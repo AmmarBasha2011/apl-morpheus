@@ -1,3 +1,5 @@
+Last updated: 2026-12-22
+
 # مكتبة morpheus للغة APL
 
 مكتبة morpheus للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `morpheus`.
